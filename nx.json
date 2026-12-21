@@ -12,6 +12,13 @@
     "test": {
       "cache": true,
       "dependsOn": ["^test"]
+    },
+    "nx-release-publish": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm stage publish --access public",
+        "cwd": "{projectRoot}"
+      }
     }
   },
   "release": {

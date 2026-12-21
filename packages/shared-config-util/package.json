@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config-util",
-  "version": "0.8.7",
+  "version": "0.8.8",
   "description": "Standard shared config for tagproject utilities",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tagproject/shared-config#readme",
@@ -18,15 +18,6 @@
   "bin": {
     "shared-config": "bin/shared-config.js",
     "shared-config-util": "bin/shared-config-util.js"
-  },
-  "targets": {
-    "nx-release-publish": {
-      "executor": "nx:run-commands",
-      "options": {
-        "command": "npm stage publish --access public",
-        "cwd": "{projectRoot}"
-      }
-    }
   },
   "repository": {
     "type": "git",
