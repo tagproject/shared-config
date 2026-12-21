@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist",
+    "newLine": "lf",
+    "allowUnreachableCode": false,
+    "allowJs": true,
+    "declaration": true,
+    "incremental": false,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "preserveConstEnums": true,
+    "removeComments": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "typeRoots": ["typings/", "node_modules/@types/"]
+  },
+  "exclude": ["node_modules", "bin"],
+  "include": ["src/cli/**/*"],
+  "files": ["src/index.ts"]
+}

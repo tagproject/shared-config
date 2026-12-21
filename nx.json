@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "defaultBase": "dev",
+  "neverConnectToCloud": true,
+  "analytics": false,
+  "targetDefaults": {
+    "build": {
+      "cache": true,
+      "dependsOn": ["^build"],
+      "outputs": ["{projectRoot}/dist"]
+    },
+    "test": {
+      "cache": true,
+      "dependsOn": ["^test"]
+    }
+  },
+  "release": {
+    "groups": {
+      "common-config": {
+        "projects": ["@tagproject/shared-config-*"],
+        "projectsRelationship": "fixed"
+      }
+    }
+  }
+}

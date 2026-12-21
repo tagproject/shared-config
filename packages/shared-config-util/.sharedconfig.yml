@@ -1,0 +1,49 @@
+sharedDir: '.config'
+outputDir: 'dist'
+
+mergeRules:
+  '.vscode/cspell.json': ['words', 'ignorePaths', 'language']
+  '.vscode/launch.json': ['configurations']
+  '.vscode/settings.json':
+    [
+      'javascript.preferences.importModuleSpecifierEnding',
+      'typescript.preferences.importModuleSpecifierEnding',
+      'typescript.preferences.importModuleSpecifier',
+      'material-icon-theme.files.associations',
+    ]
+  '.gitignore': true
+  '.npmignore': true
+  '.prettierignore': true
+
+ignorePatterns:
+  '.gitignore': [
+    '.editorconfig',
+    '.env',
+    '.env.*',
+    '!.env.example',
+    '.prettierignore',
+    '.prettierrc',
+    '.vscode',
+    'node_modules',
+  ]
+  '.npmignore': [
+    '.editorconfig',
+    '.env',
+    '.env.*',
+    '!.env.example',
+    '.prettierignore',
+    '.prettierrc',
+    '.vscode',
+    "CODE_OF_CONDUCT.md",
+    "SECURITY.md",
+    "docs",
+    "example",
+    "media",
+    "node_modules"
+  ]
+
+scripts:
+  'prepare': 'run-s prepare:*'
+  'prepare:config': 'shared-config'
+  'lint': 'run-s lint:*'
+  'lint:spell': 'cspell -c .vscode/cspell.json --no-summary "**/*.{js,ts,tsx,md,yml,json}"'

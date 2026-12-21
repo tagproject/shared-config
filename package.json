@@ -1,0 +1,41 @@
+{
+  "name": "@tagproject/shared-config",
+  "version": "0.8.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Shared configs monorepo",
+  "repository": {
+    "type": "git",
+    "url": "https://forgejo.localstage.dev/quark/common-config.git"
+  },
+  "engines": {
+    "node": ">= 26.13.1",
+    "npm": ">= 12.2.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "nx run-many -t build",
+    "publish": "nx release publish --access public",
+    "test": "cspell --quiet -c .vscode/cspell.json \"**/*.{js,ts,tsx,md,yml,json}\" --dot --verbose",
+    "prepare": "husky",
+    "bump:patch": "nx release version patch --git-commit=false --git-tag=false",
+    "bump:minor": "nx release version minor --git-commit=false --git-tag=false",
+    "bump:major": "nx release version major --git-commit=false --git-tag=false"
+  },
+  "devDependencies": {
+    "@cspell/dict-en_us": "4.x",
+    "@cspell/dict-en-gb": "5.x",
+    "@cspell/dict-ru_ru": "2.x",
+    "@nx/js": "24.1.1",
+    "changelog-guru": "5.x",
+    "cspell": "10.x",
+    "husky": "9.x",
+    "nx": "24.x"
+  },
+  "allowScripts": {
+    "nx@24.1.1": true,
+    "@parcel/watcher@2.6.0": true
+  }
+}

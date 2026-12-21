@@ -1,0 +1,11 @@
+*.log
+.config
+.editorconfig
+.env
+.env.*
+!.env.example
+.prettierignore
+.prettierrc
+.vscode
+.nx/
+.husky/
