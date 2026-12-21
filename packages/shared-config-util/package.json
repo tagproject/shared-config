@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config-util",
-  "version": "0.8.8",
+  "version": "0.8.9",
   "description": "Standard shared config for tagproject utilities",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tagproject/shared-config#readme",
@@ -28,20 +28,16 @@
     "npm": ">= 11.0.0"
   },
   "scripts": {
-    "build": "standard-shared-config build",
-    "generate": "changelog generate --bump",
+    "build": "npx standard-shared-config build",
     "lint": "cspell -c .vscode/cspell.json --no-summary \"**/*.{js,ts,tsx,md,yml,json}\"",
     "release": "run-s lint build generate"
   },
-  "dependencies": {
-    "standard-shared-config": "5.x"
-  },
   "peerDependencies": {
-    "@cspell/dict-en_us": "4.x",
-    "@cspell/dict-en-gb": "5.x",
-    "@cspell/dict-ru_ru": "2.x",
-    "cspell": "10.x",
-    "npm-run-all2": "9.x",
-    "prettier": "3.x"
+    "@cspell/dict-en_us": "4.4.46",
+    "@cspell/dict-en-gb": "5.0.41",
+    "@cspell/dict-ru_ru": "2.3.6",
+    "cspell": "10.7.0",
+    "npm-run-all2": "9.1.0",
+    "prettier": "3.10.3"
   }
 }
