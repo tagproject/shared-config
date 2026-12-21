@@ -1,0 +1,10 @@
+!.env.example
+**/dist/
+**/bin/
+*.log
+.env
+.env.*
+.husky/_
+.nx/
+node_modules
+npm-debug.log*
