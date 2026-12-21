@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config-util",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Standard shared config for tagproject utilities",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tagproject/shared-config#readme",
@@ -25,7 +25,7 @@
   },
   "engines": {
     "node": ">= 26.13.1",
-    "npm": ">= 12.2.0"
+    "npm": ">= 11.0.0"
   },
   "scripts": {
     "build": "standard-shared-config build",
