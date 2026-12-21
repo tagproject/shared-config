@@ -24,7 +24,7 @@ npm install @tagproject/shared-config-util --save-dev
 
 ## Usage
 
-- Add `"prepare:config": "shared-config"` to `scripts` property in your `package.json`
+- Add `"prepare:config": "shared-config-[pkg | util]"` to `scripts` property in your `package.json`
 - Rename your `prepare` scripts to `prepare:[NAME]`
 - Add `"prepare": "run-s prepare:*"`
 - Run `npm run prepare`

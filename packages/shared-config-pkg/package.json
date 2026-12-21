@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config-pkg",
-  "version": "0.8.11",
+  "version": "0.8.12",
   "description": "Standard shared config for tagproject packages",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tagproject/shared-config#readme",
@@ -16,7 +16,6 @@
   "type": "module",
   "exports": "./dist/index.js",
   "bin": {
-    "shared-config": "bin/shared-config.js",
     "shared-config-pkg": "bin/shared-config-pkg.js"
   },
   "repository": {
@@ -33,8 +32,8 @@
     "release": "run-s lint build generate"
   },
   "peerDependencies": {
-    "@cspell/dict-en-gb": "5.0.41",
     "@cspell/dict-en_us": "4.4.46",
+    "@cspell/dict-en-gb": "5.0.41",
     "@cspell/dict-ru_ru": "2.3.6",
     "@types/node": "26.6.12",
     "@typescript-eslint/eslint-plugin": "8.77.0",
