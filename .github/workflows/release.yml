@@ -6,21 +6,6 @@ on:
       - main
 
 jobs:
-  sync:
-    name: Sync labels
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      issues: write
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-
-      - name: Sync project labels
-        uses: micnncim/action-label-syncer@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
   publish:
     name: Publish packages
     needs: [sync]

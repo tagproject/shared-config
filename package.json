@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config",
-  "version": "0.8.3",
+  "version": "0.8.5",
   "private": true,
   "license": "Apache-2.0",
   "description": "Shared configs monorepo",
@@ -18,8 +18,8 @@
   "scripts": {
     "build": "nx run-many -t build",
     "publish": "nx release publish --access public",
-    "test": "cspell --quiet -c .vscode/cspell.json \"**/*.{js,ts,tsx,md,yml,json}\" --dot --verbose",
-    "prepare": "husky",
+    "lint": "cspell --quiet -c .vscode/cspell.json \"**/*.{js,ts,tsx,md,yml,json}\" --dot --verbose",
+    "prepare": "husky install",
     "bump:patch": "nx release version patch --git-commit=false --git-tag=false",
     "bump:minor": "nx release version minor --git-commit=false --git-tag=false",
     "bump:major": "nx release version major --git-commit=false --git-tag=false"

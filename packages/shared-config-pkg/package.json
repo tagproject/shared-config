@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config-pkg",
-  "version": "0.8.3",
+  "version": "0.8.5",
   "description": "Standard shared config for tagproject packages",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tagproject/shared-config#readme",
@@ -26,6 +26,15 @@
   "engines": {
     "node": ">= 26.13.1",
     "npm": ">= 11.0.0"
+  },
+  "targets": {
+    "nx-release-publish": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm stage publish --access public",
+        "cwd": "{projectRoot}"
+      }
+    }
   },
   "scripts": {
     "build": "standard-shared-config build",
