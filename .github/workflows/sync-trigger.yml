@@ -1,0 +1,22 @@
+name: Pull Request Labeler Trigger
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, locked]
+
+permissions:
+  contents: read
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record PR number
+        run: |
+          echo "${{ github.event.pull_request.number }}" > pr-number.txt
+      - name: Upload PR number
+        uses: actions/upload-artifact@v7
+        with:
+          name: pr-number
+          path: pr-number.txt
+          retention-days: 1
