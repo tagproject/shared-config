@@ -41,6 +41,7 @@ ignorePatterns:
     'logs',
     'node_modules',
     'vite.config.ts',
+    'vitest.config.ts'
   ]
   '.npmignore': [
     '**/__benchmark__/**',
@@ -73,6 +74,7 @@ ignorePatterns:
     'codecov.yml',
     'codegen.yml',
     'vite.config.ts',
+    'vitest.config.ts'
   ]
   '.eslintignore': [
     '*.gql',
