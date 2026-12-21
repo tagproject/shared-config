@@ -1,9 +1,11 @@
 {
   "compilerOptions": {
-    "target": "es2020",
+    "target": "es2024",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
+    "rootDir": "./src",
     "outDir": "dist",
+    "types": ["node"],
     "newLine": "lf",
     "allowUnreachableCode": false,
     "allowJs": true,
@@ -18,7 +20,7 @@
     "removeComments": true,
     "resolveJsonModule": true,
     "strict": true,
-    "typeRoots": ["typings/", "node_modules/@types/"]
+    "verbatimModuleSyntax": true
   },
   "exclude": ["node_modules", "bin"],
   "include": ["src/cli/**/*"],
