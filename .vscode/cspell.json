@@ -6,7 +6,7 @@
     "@cspell/dict-en-gb/cspell-ext.json",
     "@cspell/dict-en_us/cspell-ext.json"
   ],
-  "ignorePaths": ["node_modules", "coverage", "dist", "build", "**/.vscode/extensions.json", "**/.vscode/settings.json"],
+  "ignorePaths": ["node_modules", "coverage", ".nx", "dist", "build", "**/.vscode/extensions.json", "**/.vscode/settings.json"],
   "words": [
     "BCBEC0",
     "Daniil",
