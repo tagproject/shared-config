@@ -27,9 +27,12 @@
     "npm": ">= 11.0.0"
   },
   "scripts": {
-    "build": "npx standard-shared-config build",
+    "build": "standard-shared-config build",
     "lint": "cspell -c .vscode/cspell.json --no-summary \"**/*.{js,ts,tsx,md,yml,json}\"",
     "release": "run-s lint build generate"
+  },
+  "dependencies": {
+    "standard-shared-config": "^5.1.2"
   },
   "peerDependencies": {
     "@cspell/dict-en_us": "4.4.46",

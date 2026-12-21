@@ -20,7 +20,7 @@
     "build": "nx run-many -t build",
     "generate": "npx changelog-guru generate --bump",
     "lint": "cspell --quiet -c .vscode/cspell.json \"**/*.{js,ts,tsx,md,yml,json}\" --dot --verbose",
-    "prepare": "husky install",
+    "prepare": "husky",
     "publish": "nx release publish --access public"
   },
   "devDependencies": {
