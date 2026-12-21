@@ -1,5 +1,6 @@
 !.env.example
 **/dist/
+**/bin/
 *.log
 .env
 .env.*
