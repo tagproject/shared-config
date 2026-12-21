@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config-pkg",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Standard shared config for tagproject packages",
   "license": "Apache-2.0",
   "homepage": "https://github.com/tagproject/shared-config#readme",
