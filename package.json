@@ -1,9 +1,13 @@
 {
   "name": "@tagproject/shared-config",
-  "version": "0.8.9",
-  "private": true,
-  "license": "Apache-2.0",
+  "version": "0.8.10",
   "description": "Shared configs monorepo",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "commonjs",
+  "workspaces": [
+    "packages/*"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/tagproject/shared-config.git"
@@ -12,18 +16,12 @@
     "node": ">= 26.13.1",
     "npm": ">= 11.0.0"
   },
-  "workspaces": [
-    "packages/*"
-  ],
   "scripts": {
     "build": "nx run-many -t build",
-    "publish": "nx release publish --access public",
     "generate": "npx changelog-guru generate --bump",
     "lint": "cspell --quiet -c .vscode/cspell.json \"**/*.{js,ts,tsx,md,yml,json}\" --dot --verbose",
     "prepare": "husky install",
-    "bump:patch": "nx release version patch --git-commit=false --git-tag=false",
-    "bump:minor": "nx release version minor --git-commit=false --git-tag=false",
-    "bump:major": "nx release version major --git-commit=false --git-tag=false"
+    "publish": "nx release publish --access public"
   },
   "devDependencies": {
     "@cspell/dict-en_us": "4.4.46",
@@ -32,8 +30,5 @@
     "cspell": "10.7.0",
     "husky": "9.1.7",
     "nx": "24.1.1"
-  },
-  "allowScripts": {
-    "nx@24.1.1": true
   }
 }
