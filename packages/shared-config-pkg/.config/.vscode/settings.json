@@ -1,50 +1,59 @@
 {
+  "[graphql]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[javascript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[json]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[markdown]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
   "cSpell.language": "en,ru",
-  "js/ts.preferences.importModuleSpecifier": "non-relative",
-  "js/ts.tsdk.path": "./node_modules/typescript/dist",
-  "prettier.prettierPath": "./node_modules/prettier",
+  "js/ts.tsdk.path": "./node_modules/typescript/lib",
+  "js/ts.preferences.importModuleSpecifier": "shortest",
   "importSorter.generalConfiguration.sortOnBeforeSave": true,
   "importSorter.importStringConfiguration.maximumNumberOfImportExpressionsPerLine.count": 120,
   "importSorter.importStringConfiguration.trailingComma": "multiLine",
-  "importSorter.sortConfiguration.removeUnusedImports": false,
-  "importSorter.sortConfiguration.customOrderingRules.defaultOrderLevel": 20,
-  "importSorter.sortConfiguration.customOrderingRules.defaultNumberOfEmptyLinesAfterGroup": 1,
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "never" },
+  "eslint.codeActionsOnSave.rules": [
+    "!@typescript-eslint/no-unnecessary-type-arguments",
+    "!@typescript-eslint/no-unnecessary-type-parameters",
+    "*"
+  ],
   "importSorter.sortConfiguration.customOrderingRules.rules": [
     {
       "type": "importMember",
-      "regex": "^$",
+      "regex": "^\\*",
       "orderLevel": 10,
       "disableSort": true
     },
     {
-      "type": "path",
-      "regex": "^(?![_~])[A-Za-z@]{1,}",
+      "regex": "^(?!~)[^.@]",
+      "orderLevel": 10
+    },
+    {
+      "regex": "^[@]",
       "orderLevel": 20
     },
     {
-      "type": "path",
-      "regex": "^[\\.]{1,}",
+      "regex": "^[\\~]",
+      "orderLevel": 20
+    },
+    {
+      "regex": "^[.](?!/style)",
       "orderLevel": 30
     },
     {
-      "type": "path",
-      "regex": "^~",
+      "regex": "^[.]/style",
       "orderLevel": 40
     },
     {
-      "type": "path",
-      "regex": "^_",
-      "orderLevel": 50
-    },
-    {
-      "type": "path",
-      "regex": "css$",
-      "orderLevel": 60
+      "type": "importMember",
+      "regex": "^$",
+      "orderLevel": 40,
+      "disableSort": true
     }
   ],
-  "files.watcherExclude": {
-    "**/.git/objects/**": true,
-    "**/.git/subtree-cache/**": true,
-    "**/node_modules/**/*": true
+  "importSorter.sortConfiguration.removeUnusedImports": false,
+  "yaml.schemas": {
+    "https://json.schemastore.org/github-workflow.json": ".github/workflows/*"
   }
 }

@@ -22,7 +22,7 @@
     "strict": true,
     "verbatimModuleSyntax": true
   },
-  "exclude": ["node_modules", "bin"],
+  "exclude": ["node_modules", "bin", "eslint.config.*", "vitest.config.*"],
   "include": ["src/cli/**/*"],
   "files": ["src/index.ts"]
 }

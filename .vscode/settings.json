@@ -12,6 +12,12 @@
   "importSorter.generalConfiguration.sortOnBeforeSave": true,
   "importSorter.importStringConfiguration.maximumNumberOfImportExpressionsPerLine.count": 120,
   "importSorter.importStringConfiguration.trailingComma": "multiLine",
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "never" },
+  "eslint.codeActionsOnSave.rules": [
+    "!@typescript-eslint/no-unnecessary-type-arguments",
+    "!@typescript-eslint/no-unnecessary-type-parameters",
+    "*"
+  ],
   "importSorter.sortConfiguration.customOrderingRules.rules": [
     {
       "type": "importMember",
