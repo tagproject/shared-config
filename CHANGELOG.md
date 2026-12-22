@@ -15,6 +15,10 @@
 
 </details>
 
+# :memo: Internal changes
+
+- Bump dependencies [`9cbff94`](https://github.com/tagproject/shared-config/commit/9cbff944d80523b69382fd335eea906cf2826a293e52a9178429caf7b4b70bda)
+
 ---
 
 # Contributors
