@@ -1,23 +1,41 @@
-import nPlugin from 'eslint-plugin-n';
+/// <reference types="node" />
+
+import nodePlugin from 'eslint-plugin-n';
 import promisePlugin from 'eslint-plugin-promise';
 import { defineConfig } from 'eslint/config';
 import globals from 'globals';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import tseslint from 'typescript-eslint';
 
 import js from '@eslint/js';
-import stylistic from '@stylistic/eslint-plugin';
+import stylisticPlugin from '@stylistic/eslint-plugin';
 import vitestPlugin from '@vitest/eslint-plugin';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 export default defineConfig([
   {
-    ignores: ['*.cjs', '*.js', 'bin/*', 'dist/**', 'node_modules/**'],
+    ignores: [
+      '**/*.gql',
+      '**/eslint.config.*',
+      '**/*.js',
+      '**/__generated__/**',
+      '*.cjs',
+      '*.js',
+      'bin/*',
+      'dist/**',
+      'dist/**',
+      'node_modules/**',
+    ],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {
-    plugins: { n: nPlugin },
+    plugins: { n: nodePlugin },
     rules: {
-      ...nPlugin.configs.recommended.rules,
+      ...nodePlugin.configs.recommended.rules,
       'n/no-empty-function': 'off',
       'n/no-missing-import': 'off',
       'n/no-missing-require': 'off',
@@ -33,15 +51,14 @@ export default defineConfig([
     },
   },
   {
-    plugins: { '@stylistic': stylistic },
+    plugins: { '@stylistic': stylisticPlugin },
     rules: {
-      '@stylistic/array-bracket-newline': ['error', 'consistent'],
+      '@stylistic/list-style': 'error',
       '@stylistic/arrow-parens': ['error', 'as-needed'],
       '@stylistic/arrow-spacing': 'error',
       '@stylistic/brace-style': ['error', '1tbs'],
-      '@stylistic/curly': ['error', 'multi-line'],
       '@stylistic/eol-last': 'error',
-      '@stylistic/func-call-spacing': ['error', 'never'],
+      '@stylistic/function-call-spacing': ['error', 'never'],
       '@stylistic/indent': ['error', 2, { SwitchCase: 1, ImportDeclaration: 2 }],
       '@stylistic/key-spacing': 'error',
       '@stylistic/keyword-spacing': 'error',
@@ -54,8 +71,6 @@ export default defineConfig([
       '@stylistic/no-tabs': 'error',
       '@stylistic/no-trailing-spaces': 'error',
       '@stylistic/no-whitespace-before-property': 'error',
-      '@stylistic/object-curly-newline': 'error',
-      '@stylistic/object-curly-spacing': ['error', 'always'],
       '@stylistic/padding-line-between-statements': [
         'error',
         { blankLine: 'always', prev: '*', next: 'return' },
@@ -90,7 +105,7 @@ export default defineConfig([
       },
       parserOptions: {
         projectService: true,
-        tsconfigRootDir: import.meta.dirname,
+        tsconfigRootDir: __dirname,
       },
     },
     rules: {
@@ -182,11 +197,8 @@ export default defineConfig([
         },
       ],
       '@typescript-eslint/no-shadow': 'error',
-      '@typescript-eslint/no-unnecessary-type-arguments': 'warn',
-      '@typescript-eslint/no-unused-vars': [
-        'error',
-        { argsIgnorePattern: '^_', varsIgnorePattern: '^_$' },
-      ],
+      '@typescript-eslint/no-unnecessary-type-arguments': 'off',
+      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_$' }],
       '@typescript-eslint/no-useless-constructor': 'error',
       '@typescript-eslint/prefer-for-of': 'warn',
       '@typescript-eslint/prefer-function-type': 'warn',
@@ -195,6 +207,7 @@ export default defineConfig([
 
       'arrow-body-style': ['error', 'as-needed'],
       'block-scoped-var': 'error',
+      curly: ['error', 'multi-line'],
       eqeqeq: 'error',
       'generator-star-spacing': ['error', 'after'],
       'max-classes-per-file': ['error', 1],
@@ -228,7 +241,6 @@ export default defineConfig([
       'no-useless-return': 'error',
       'no-var': 'error',
       'object-shorthand': ['error', 'always'],
-      'optimize-regex/optimize-regex': 'warn',
       'prefer-arrow-callback': 'error',
       'prefer-const': 'error',
       'prefer-destructuring': 'error',
@@ -239,10 +251,31 @@ export default defineConfig([
     },
   },
   {
-    files: ['**/__tests__/**/*.test.(ts|tsx)'],
+    files: ['*.config.{ts,mts}'],
+    languageOptions: {
+      parserOptions: {
+        projectService: false,
+        project: './tsconfig.eslint.json',
+        tsconfigRootDir: __dirname,
+      },
+    },
+  },
+  {
+    files: ['**/__tests__/**/*.test.{ts,tsx}'],
+    languageOptions: {
+      parserOptions: {
+        projectService: false,
+        project: './tsconfig.test.json',
+        tsconfigRootDir: __dirname,
+      },
+    },
     plugins: { vitest: vitestPlugin },
     rules: {
       ...vitestPlugin.configs.recommended.rules,
+      '@typescript-eslint/no-explicit-any': 'off',
+      '@typescript-eslint/no-magic-numbers': 'off',
+      'max-lines-per-function': ['error', { max: 200 }],
+      'no-underscore-dangle': 'off',
     },
   },
 ]);

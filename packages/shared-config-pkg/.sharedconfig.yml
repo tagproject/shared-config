@@ -30,7 +30,7 @@ ignorePatterns:
     '.env.*',
     '!.env.example',
     '.eslintcache',
-    '.eslintignore',
+    '.eslint.*',
     '.eslintrc',
     '.husky',
     '.prettierignore',
@@ -54,33 +54,26 @@ ignorePatterns:
     '!.env.example',
     '.changelogrc.yml',
     '.config',
-    '.eslintignore',
-    '.eslintrc',
+    '.eslint.*',
     '.gitattributes',
     '.github',
     '.husky',
     '.prettierignore',
     '.prettierrc',
     '.vscode',
-    "coverage",
-    "docs",
-    "example",
-    "media",
-    "node_modules",
-    "src",
-    "typings",
-    "CODE_OF_CONDUCT.md",
-    "SECURITY.md",
+    'coverage',
+    'docs',
+    'example',
+    'media',
+    'node_modules',
+    'src',
+    'typings',
+    'CODE_OF_CONDUCT.md',
+    'SECURITY.md',
     'codecov.yml',
     'codegen.yml',
     'vite.config.ts',
     'vitest.config.ts'
-  ]
-  '.eslintignore': [
-    '*.gql',
-    '*.js',
-    '__generated__',
-    'dist'
   ]
   '.prettierignore': [
     'dist'
@@ -91,15 +84,14 @@ executableFiles: ['.husky/commit-msg', '.husky/pre-commit']
 scripts:
   'build': 'run-s build:*'
   'build:ts': 'rimraf dist && tsc --extendedDiagnostics'
-  'generate': 'run-s generate:*'
-  'generate:changelog': 'npx changelog-guru generate --bump'
+  'generate': 'npx changelog-guru generate --bump'
   'prepare': 'run-s prepare:*'
   'prepare:config': 'shared-config'
-  'prepare:husky': 'husky install'
+  'prepare:husky': 'husky'
   'lint': 'run-s lint:*'
   'lint:code': 'rimraf coverage && eslint src --ext .ts'
   'lint:spell': 'cspell -c .vscode/cspell.json --no-summary "**/*.{js,ts,tsx,md,yml,json}"'
-  'test': 'vitest'
+  'test': 'vitest run'
   'release': 'run-s prepare lint test build generate'
 
 package:

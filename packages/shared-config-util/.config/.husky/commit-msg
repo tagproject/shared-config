@@ -1,1 +1,0 @@
-node node_modules/.bin/changelog lint --message $1

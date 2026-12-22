@@ -1,1 +1,1 @@
-node node_modules/.bin/changelog lint --message $1
+npx changelog-guru lint --message $1
