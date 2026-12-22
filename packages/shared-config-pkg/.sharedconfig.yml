@@ -86,7 +86,7 @@ scripts:
   'build:ts': 'rimraf dist && tsc --extendedDiagnostics'
   'generate': 'npx changelog-guru generate --bump'
   'prepare': 'run-s prepare:*'
-  'prepare:config': 'shared-config'
+  'prepare:config': 'shared-config-pkg'
   'prepare:husky': 'husky'
   'lint': 'run-s lint:*'
   'lint:code': 'rimraf coverage && eslint src --ext .ts'
