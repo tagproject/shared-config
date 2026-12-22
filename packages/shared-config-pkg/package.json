@@ -32,11 +32,11 @@
     "release": "run-s lint build generate"
   },
   "dependencies": {
-    "standard-shared-config": "^6.1.1"
+    "standard-shared-config": "^6.1.2"
   },
   "peerDependencies": {
-    "@cspell/dict-en-gb": "^5.0.41",
     "@cspell/dict-en_us": "^4.4.46",
+    "@cspell/dict-en-gb": "^5.0.41",
     "@cspell/dict-ru_ru": "^2.3.6",
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.1.0",

@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Shared configs monorepo",
   "license": "Apache-2.0",
   "private": true,
@@ -33,12 +33,5 @@
     "husky": "^9.1.7",
     "nx": "^24.1.1",
     "typescript": "^6.0.3"
-  },
-  "allowScripts": {
-    "nx@24.1.1": true,
-    "esbuild@0.28.2": true
-  },
-  "overrides": {
-    "minimatch@^11.0.0": "^11.0.22"
   }
 }
