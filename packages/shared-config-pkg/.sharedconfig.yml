@@ -29,9 +29,6 @@ ignorePatterns:
     '.env',
     '.env.*',
     '!.env.example',
-    '.eslintcache',
-    '.eslint.*',
-    '.eslintrc',
     '.husky',
     '.prettierignore',
     '.prettierrc',
@@ -40,8 +37,8 @@ ignorePatterns:
     'dist',
     'logs',
     'node_modules',
-    'vite.config.ts',
-    'vitest.config.ts'
+    '*.config.ts',
+    '*.config.mts'
   ]
   '.npmignore': [
     '**/__benchmark__/**',
@@ -54,7 +51,6 @@ ignorePatterns:
     '!.env.example',
     '.changelogrc.yml',
     '.config',
-    '.eslint.*',
     '.gitattributes',
     '.github',
     '.husky',
@@ -72,8 +68,8 @@ ignorePatterns:
     'SECURITY.md',
     'codecov.yml',
     'codegen.yml',
-    'vite.config.ts',
-    'vitest.config.ts'
+    '*.config.ts',
+    '*.config.mts'
   ]
   '.prettierignore': [
     'dist'
