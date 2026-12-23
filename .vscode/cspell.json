@@ -6,7 +6,15 @@
     "@cspell/dict-en-gb/cspell-ext.json",
     "@cspell/dict-en_us/cspell-ext.json"
   ],
-  "ignorePaths": ["node_modules", "coverage", ".nx", "dist", "build", "**/.vscode/extensions.json", "**/.vscode/settings.json"],
+  "ignorePaths": [
+    "node_modules",
+    "coverage",
+    ".nx",
+    "dist",
+    "build",
+    "**/.vscode/extensions.json",
+    "**/.vscode/settings.json"
+  ],
   "words": [
     "Daniil",
     "Infinitys",
@@ -24,11 +32,14 @@
     "execa",
     "filesize",
     "ignorefile",
+    "ignorefile-merge",
+    "isequal",
     "jsdom",
     "keindev",
     "lcov",
     "micnncim",
     "nodenext",
+    "nodir",
     "npmignore",
     "opensource",
     "parseable",
@@ -37,13 +48,16 @@
     "rimraf",
     "rollup",
     "sharedconfig",
+    "sharedconfig",
     "softprops",
     "syncer",
     "tada",
     "tagproject",
     "tasktree",
+    "tasktree",
+    "unionwith",
     "unionwith",
     "vite",
     "vitest"
-  ],
+  ]
 }
