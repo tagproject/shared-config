@@ -1,6 +1,6 @@
 {
   "name": "@tagproject/shared-config",
-  "version": "0.9.7",
+  "version": "0.9.9",
   "description": "Shared configs monorepo",
   "license": "Apache-2.0",
   "private": true,
