@@ -276,6 +276,22 @@ export default defineConfig([
       '@typescript-eslint/no-magic-numbers': 'off',
       'max-lines-per-function': ['error', { max: 200 }],
       'no-underscore-dangle': 'off',
+      'vitest/no-mocks-import': 'off',
+    },
+  },
+  {
+    files: ['**/__mocks__/**/*.mock.{ts,tsx}'],
+    languageOptions: {
+      parserOptions: {
+        projectService: false,
+        project: './tsconfig.test.json',
+        tsconfigRootDir: __dirname,
+      },
+    },
+    rules: {
+      '@typescript-eslint/no-explicit-any': 'off',
+      '@typescript-eslint/no-magic-numbers': 'off',
+      'no-underscore-dangle': 'off',
     },
   },
 ]);
