@@ -10,7 +10,7 @@ mergeRules:
       'javascript.preferences.importModuleSpecifierEnding',
       'typescript.preferences.importModuleSpecifierEnding',
       'typescript.preferences.importModuleSpecifier',
-      'material-icon-theme.files.associations',
+      'material-icon-theme.files.associations'
     ]
   '.gitignore': true
   '.npmignore': true
