@@ -31,11 +31,14 @@
     "execa",
     "filesize",
     "ignorefile",
+    "ignorefile-merge",
+    "isequal",
     "jsdom",
     "keindev",
     "lcov",
     "micnncim",
     "nodenext",
+    "nodir",
     "npmignore",
     "opensource",
     "parseable",
@@ -44,14 +47,16 @@
     "rimraf",
     "rollup",
     "sharedconfig",
+    "sharedconfig",
     "softprops",
     "syncer",
     "tada",
     "tagproject",
     "tasktree",
+    "tasktree",
+    "unionwith",
     "unionwith",
     "vite",
     "vitest"
   ]
 }
-
